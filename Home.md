@@ -1,0 +1,3 @@
+Welcome to the gamemakercodes wiki! So a while back there was this cool program called game maker. I used it when I was little and it required basically no coding, and you could design a very simple game - it was fun, addicting, and now about 7 years later, I want to see how it has improved. I really love the idea of being able to create a game with little to no code experience!! Of course there are options to add in coding if you know how to do it, and some pretty awesome games have been created with this program using both code and just the features within game maker itself. Has anyone out there ever used this? 
+
+I will be downloading the newer version soon and keep updating you on my progress here! Stay tuned!!
